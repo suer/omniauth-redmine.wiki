@@ -6,7 +6,7 @@ Take care of your installed and running instance of Redmine (at *redmine_url.com
 * Download and install the [**redmine-oauth-provider**](https://github.com/suer/redmine_oauth_provider) plugin (installation instructions available at the plugin's location, including restart of Redmine at the end) 
 * Visit the *redmine_url.com/oauth_clients/* with an account with Redmine Administrator privileges, create a new app by specifying the: app's name (Gitlab), Main app URL (*gitlab_url.com*) and callback url (*gitlab_url.com/auth/redmine/callback* - **Note:** the "*redmine*" part of the URL means we have to name that way the Gitlab's omniauth connector later!) and note the **Consumer Key** and **Consumer Secret** upon clicking the "Register" button.
 
-###Gitlab installation
+### Gitlab installation
 * Go to your */gitlab_install_folder/* and install gem [**omniauth-redmine**](https://github.com/suer/omniauth-redmine)
 * Open your */gitlab_install_folder/config/gitlab.yml* file (as git user), locate the *omniauth* section and make sure it looks like this:
 ```
